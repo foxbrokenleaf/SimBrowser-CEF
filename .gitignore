@@ -1,0 +1,11 @@
+node_modules/
+logs/*
+!logs/.gitkeep
+dist/
+build/
+third_party/cef/
+third_party/.downloads/
+out/
+*.log
+.DS_Store
+Thumbs.db

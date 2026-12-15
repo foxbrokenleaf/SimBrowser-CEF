@@ -1,0 +1,21 @@
+{
+  "name": "web-browser-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "基于 Chromium 的行为审计浏览器：捕获点击、输入、网络响应与控制台信息，并保存为可审查的日志。",
+  "productName": "SimBrowser",
+  "main": "src/main/main.js",
+  "author": "WebBrowserSimulator",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "node scripts/start.js",
+    "test": "node --test test/url-utils.test.js test/mime.test.js test/session-logger.test.js test/network-markdown.test.js",
+    "smoke": "node scripts/smoke.js"
+  },
+  "devDependencies": {
+    "electron": "45.7.0"
+  }
+}
